@@ -161,3 +161,7 @@ __pycache__/
 venv/
 .venv/
 db.sqlite3
+# Node
+node_modules/
+dist/
+.env
